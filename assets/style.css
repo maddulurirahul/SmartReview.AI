@@ -1,0 +1,105 @@
+:root {
+    color-scheme: light;
+}
+
+.stApp {
+    background: #f5f7fb;
+    color: #182230;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+}
+
+h1,
+h2,
+h3 {
+    color: #183b56;
+}
+
+.eyebrow,
+.mode-kicker {
+    color: #287c78;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    color: #426174;
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    font-weight: 500;
+    margin-top: -0.5rem;
+}
+
+.mode-card {
+    background: #ffffff;
+    border: 1px solid #e1e8ef;
+    border-radius: 16px;
+    min-height: 180px;
+    padding: 1.35rem 1.5rem;
+}
+
+.mode-card h3 {
+    margin: 0.65rem 0 0.5rem;
+}
+
+.mode-card p {
+    color: #526579;
+    line-height: 1.6;
+}
+
+div[data-testid="stSidebar"] {
+    background: #eef3f7;
+}
+
+div.stButton > button[kind="primary"] {
+    background: #176b68;
+    border-color: #176b68;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    background: #125653;
+    border-color: #125653;
+}
+
+.product-image-placeholder {
+    align-items: center;
+    background: #eef3f7;
+    border: 1px solid #e1e8ef;
+    border-radius: 12px;
+    color: #526579;
+    display: flex;
+    justify-content: center;
+    min-height: 150px;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    div[data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+    }
+
+    div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {
+        flex: 1 1 auto !important;
+        width: 100% !important;
+    }
+
+    .mode-card {
+        min-height: 0;
+    }
+
+    div[data-testid="stButton"] > button,
+    div[data-testid="stLinkButton"] > a,
+    div[data-testid="stDownloadButton"] > button {
+        width: 100%;
+    }
+}

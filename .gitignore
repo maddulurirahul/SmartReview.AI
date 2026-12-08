@@ -1,0 +1,23 @@
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local environment variables and secrets
+.env
+
+# Generated report output
+reports/generated/
+reports/*.csv
+reports/*.html
+reports/*.json
+reports/*.pdf
+reports/*.xlsx
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*~
+Thumbs.db
+.DS_Store
