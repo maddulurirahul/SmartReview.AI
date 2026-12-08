@@ -200,4 +200,5 @@ Automated provider and AI tests use mocks. A passing test run does not verify ex
 - **JSON download cannot be prepared:** retry the download; report generation and Streamlit download-control errors are shown in the page. A browser or operating-system download restriction must be checked in that browser.
 - **Port 8501 is already in use:** start Streamlit on another port, for example `.\.venv\Scripts\python.exe -m streamlit run app.py --server.port 8502`.
 #   S m a r t R e v i e w . A I  
+ #   S m a r t R e v i e w . A I  
  
